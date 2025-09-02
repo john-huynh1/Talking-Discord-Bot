@@ -1,0 +1,35 @@
+# Node modules (big, rebuildable)
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Environment variables (your bot token, API keys)
+.env
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# Optional: recordings or audio outputs
+recordings/
+*.wav
+*.mp3
+*.ogg
+
+# Optional: build artifacts (if you later add TypeScript or bundling)
+dist/
+build/
+*.tsbuildinfo
+
+# VSCode settings (if you don’t want them in repo)
+.vscode/
+
+# Lock files (optional; if you want reproducible installs, remove this line)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
